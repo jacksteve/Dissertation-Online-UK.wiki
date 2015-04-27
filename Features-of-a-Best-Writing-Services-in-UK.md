@@ -1,4 +1,4 @@
-``![Writing-Services](http://2.bp.blogspot.com/-7KYEt70d75M/VT3buW5b2JI/AAAAAAAABA8/cpRAMxem3Eg/s1600/whychooseus.png)
+````````![Writing-Services](http://2.bp.blogspot.com/-7KYEt70d75M/VT3buW5b2JI/AAAAAAAABA8/cpRAMxem3Eg/s1600/whychooseus.png)
 
 The best [writing services](http://www.dissertationonline.co.uk) in UK or in any other country contain best services and quality work. Not because of the reason that they are very highly qualified, but because they are highly organized. The organized work plays great role in any organization’s progress because it saves the time, extra hard work and minimize the errors. There are many ingredients which are combined to produce a master piece in writing. These ingredients increase the quality of paper and its efficacy in the eye of readers. These tactful ingredients of best writing services are as follows:
 
@@ -29,13 +29,3 @@ While doing an assignment there are many checks and balances through which an or
 
 ## Proofread
 This is one of the finest features that a writing service provides to their customers. This is almost a blessing for their customers, the reason is because that many times the work may contain errors,but is escaped. So, while proofreading those minor errors are fixed and then the writing services are able to provide the best quality work.
-
-<div id="fb-root"></div>
-<script>(function(d, s, id) {
-  var js, fjs = d.getElementsByTagName(s)[0];
-  if (d.getElementById(id)) return;
-  js = d.createElement(s); js.id = id;
-  js.src = "//connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v2.3";
-  fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'facebook-jssdk'));</script>
-<div class="fb-like" data-href="https://github.com/jacksteve/Dissertation-Online-UK/wiki/Features-of-a-Best-Writing-Services-in-UK" data-layout="standard" data-action="like" data-show-faces="true" data-share="true"></div>
